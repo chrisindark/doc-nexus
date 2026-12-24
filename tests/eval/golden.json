@@ -1,0 +1,846 @@
+{
+  "description": "Golden retrieval queries for doc-nexus eval harness.",
+  "fixture": "tests/eval/fixtures/handbook.md",
+  "queries": [
+    {
+      "id": "q001",
+      "query": "Refunds TX01 approval within 6 days",
+      "answerable": true,
+      "section": "Policy 01: Refunds",
+      "expected_span": "The Refunds standard requires TX01 approval within 6 days."
+    },
+    {
+      "id": "q002",
+      "query": "Refunds submit form TX01 review window closes",
+      "answerable": true,
+      "section": "Policy 01: Refunds",
+      "expected_span": "For Refunds, customers must submit form TX01 before the review window closes."
+    },
+    {
+      "id": "q003",
+      "query": "Refunds archives records code TX01 auditing",
+      "answerable": true,
+      "section": "Policy 01: Refunds",
+      "expected_span": "The Refunds team archives records using code TX01 for auditing."
+    },
+    {
+      "id": "q004",
+      "query": "Refunds exception manager sign-off reference TX01",
+      "answerable": true,
+      "section": "Policy 01: Refunds",
+      "expected_span": "Any Refunds exception needs manager sign-off and reference TX01."
+    },
+    {
+      "id": "q005",
+      "query": "Refunds escalation path disputes 6 business days",
+      "answerable": true,
+      "section": "Policy 01: Refunds",
+      "expected_span": "The Refunds escalation path resolves disputes in 6 business days."
+    },
+    {
+      "id": "q006",
+      "query": "Invoices TX02 approval within 7 days",
+      "answerable": true,
+      "section": "Policy 02: Invoices",
+      "expected_span": "The Invoices standard requires TX02 approval within 7 days."
+    },
+    {
+      "id": "q007",
+      "query": "Invoices submit form TX02 review window closes",
+      "answerable": true,
+      "section": "Policy 02: Invoices",
+      "expected_span": "For Invoices, customers must submit form TX02 before the review window closes."
+    },
+    {
+      "id": "q008",
+      "query": "Invoices archives records code TX02 auditing",
+      "answerable": true,
+      "section": "Policy 02: Invoices",
+      "expected_span": "The Invoices team archives records using code TX02 for auditing."
+    },
+    {
+      "id": "q009",
+      "query": "Invoices exception manager sign-off reference TX02",
+      "answerable": true,
+      "section": "Policy 02: Invoices",
+      "expected_span": "Any Invoices exception needs manager sign-off and reference TX02."
+    },
+    {
+      "id": "q010",
+      "query": "Invoices escalation path disputes 7 business days",
+      "answerable": true,
+      "section": "Policy 02: Invoices",
+      "expected_span": "The Invoices escalation path resolves disputes in 7 business days."
+    },
+    {
+      "id": "q011",
+      "query": "Shipping TX03 approval within 8 days",
+      "answerable": true,
+      "section": "Policy 03: Shipping",
+      "expected_span": "The Shipping standard requires TX03 approval within 8 days."
+    },
+    {
+      "id": "q012",
+      "query": "Shipping submit form TX03 review window closes",
+      "answerable": true,
+      "section": "Policy 03: Shipping",
+      "expected_span": "For Shipping, customers must submit form TX03 before the review window closes."
+    },
+    {
+      "id": "q013",
+      "query": "Shipping archives records code TX03 auditing",
+      "answerable": true,
+      "section": "Policy 03: Shipping",
+      "expected_span": "The Shipping team archives records using code TX03 for auditing."
+    },
+    {
+      "id": "q014",
+      "query": "Shipping exception manager sign-off reference TX03",
+      "answerable": true,
+      "section": "Policy 03: Shipping",
+      "expected_span": "Any Shipping exception needs manager sign-off and reference TX03."
+    },
+    {
+      "id": "q015",
+      "query": "Shipping escalation path disputes 8 business days",
+      "answerable": true,
+      "section": "Policy 03: Shipping",
+      "expected_span": "The Shipping escalation path resolves disputes in 8 business days."
+    },
+    {
+      "id": "q016",
+      "query": "Onboarding TX04 approval within 9 days",
+      "answerable": true,
+      "section": "Policy 04: Onboarding",
+      "expected_span": "The Onboarding standard requires TX04 approval within 9 days."
+    },
+    {
+      "id": "q017",
+      "query": "Onboarding submit form TX04 review window closes",
+      "answerable": true,
+      "section": "Policy 04: Onboarding",
+      "expected_span": "For Onboarding, customers must submit form TX04 before the review window closes."
+    },
+    {
+      "id": "q018",
+      "query": "Onboarding archives records code TX04 auditing",
+      "answerable": true,
+      "section": "Policy 04: Onboarding",
+      "expected_span": "The Onboarding team archives records using code TX04 for auditing."
+    },
+    {
+      "id": "q019",
+      "query": "Onboarding exception manager sign-off reference TX04",
+      "answerable": true,
+      "section": "Policy 04: Onboarding",
+      "expected_span": "Any Onboarding exception needs manager sign-off and reference TX04."
+    },
+    {
+      "id": "q020",
+      "query": "Onboarding escalation path disputes 9 business days",
+      "answerable": true,
+      "section": "Policy 04: Onboarding",
+      "expected_span": "The Onboarding escalation path resolves disputes in 9 business days."
+    },
+    {
+      "id": "q021",
+      "query": "Access TX05 approval within 10 days",
+      "answerable": true,
+      "section": "Policy 05: Access",
+      "expected_span": "The Access standard requires TX05 approval within 10 days."
+    },
+    {
+      "id": "q022",
+      "query": "Access submit form TX05 review window closes",
+      "answerable": true,
+      "section": "Policy 05: Access",
+      "expected_span": "For Access, customers must submit form TX05 before the review window closes."
+    },
+    {
+      "id": "q023",
+      "query": "Access archives records code TX05 auditing",
+      "answerable": true,
+      "section": "Policy 05: Access",
+      "expected_span": "The Access team archives records using code TX05 for auditing."
+    },
+    {
+      "id": "q024",
+      "query": "Access exception manager sign-off reference TX05",
+      "answerable": true,
+      "section": "Policy 05: Access",
+      "expected_span": "Any Access exception needs manager sign-off and reference TX05."
+    },
+    {
+      "id": "q025",
+      "query": "Access escalation path disputes 10 business days",
+      "answerable": true,
+      "section": "Policy 05: Access",
+      "expected_span": "The Access escalation path resolves disputes in 10 business days."
+    },
+    {
+      "id": "q026",
+      "query": "Backups TX06 approval within 11 days",
+      "answerable": true,
+      "section": "Policy 06: Backups",
+      "expected_span": "The Backups standard requires TX06 approval within 11 days."
+    },
+    {
+      "id": "q027",
+      "query": "Backups submit form TX06 review window closes",
+      "answerable": true,
+      "section": "Policy 06: Backups",
+      "expected_span": "For Backups, customers must submit form TX06 before the review window closes."
+    },
+    {
+      "id": "q028",
+      "query": "Backups archives records code TX06 auditing",
+      "answerable": true,
+      "section": "Policy 06: Backups",
+      "expected_span": "The Backups team archives records using code TX06 for auditing."
+    },
+    {
+      "id": "q029",
+      "query": "Backups exception manager sign-off reference TX06",
+      "answerable": true,
+      "section": "Policy 06: Backups",
+      "expected_span": "Any Backups exception needs manager sign-off and reference TX06."
+    },
+    {
+      "id": "q030",
+      "query": "Backups escalation path disputes 11 business days",
+      "answerable": true,
+      "section": "Policy 06: Backups",
+      "expected_span": "The Backups escalation path resolves disputes in 11 business days."
+    },
+    {
+      "id": "q031",
+      "query": "Encryption TX07 approval within 5 days",
+      "answerable": true,
+      "section": "Policy 07: Encryption",
+      "expected_span": "The Encryption standard requires TX07 approval within 5 days."
+    },
+    {
+      "id": "q032",
+      "query": "Encryption submit form TX07 review window closes",
+      "answerable": true,
+      "section": "Policy 07: Encryption",
+      "expected_span": "For Encryption, customers must submit form TX07 before the review window closes."
+    },
+    {
+      "id": "q033",
+      "query": "Encryption archives records code TX07 auditing",
+      "answerable": true,
+      "section": "Policy 07: Encryption",
+      "expected_span": "The Encryption team archives records using code TX07 for auditing."
+    },
+    {
+      "id": "q034",
+      "query": "Encryption exception manager sign-off reference TX07",
+      "answerable": true,
+      "section": "Policy 07: Encryption",
+      "expected_span": "Any Encryption exception needs manager sign-off and reference TX07."
+    },
+    {
+      "id": "q035",
+      "query": "Encryption escalation path disputes 5 business days",
+      "answerable": true,
+      "section": "Policy 07: Encryption",
+      "expected_span": "The Encryption escalation path resolves disputes in 5 business days."
+    },
+    {
+      "id": "q036",
+      "query": "Retention TX08 approval within 6 days",
+      "answerable": true,
+      "section": "Policy 08: Retention",
+      "expected_span": "The Retention standard requires TX08 approval within 6 days."
+    },
+    {
+      "id": "q037",
+      "query": "Retention submit form TX08 review window closes",
+      "answerable": true,
+      "section": "Policy 08: Retention",
+      "expected_span": "For Retention, customers must submit form TX08 before the review window closes."
+    },
+    {
+      "id": "q038",
+      "query": "Retention archives records code TX08 auditing",
+      "answerable": true,
+      "section": "Policy 08: Retention",
+      "expected_span": "The Retention team archives records using code TX08 for auditing."
+    },
+    {
+      "id": "q039",
+      "query": "Retention exception manager sign-off reference TX08",
+      "answerable": true,
+      "section": "Policy 08: Retention",
+      "expected_span": "Any Retention exception needs manager sign-off and reference TX08."
+    },
+    {
+      "id": "q040",
+      "query": "Retention escalation path disputes 6 business days",
+      "answerable": true,
+      "section": "Policy 08: Retention",
+      "expected_span": "The Retention escalation path resolves disputes in 6 business days."
+    },
+    {
+      "id": "q041",
+      "query": "Payroll TX09 approval within 7 days",
+      "answerable": true,
+      "section": "Policy 09: Payroll",
+      "expected_span": "The Payroll standard requires TX09 approval within 7 days."
+    },
+    {
+      "id": "q042",
+      "query": "Payroll submit form TX09 review window closes",
+      "answerable": true,
+      "section": "Policy 09: Payroll",
+      "expected_span": "For Payroll, customers must submit form TX09 before the review window closes."
+    },
+    {
+      "id": "q043",
+      "query": "Payroll archives records code TX09 auditing",
+      "answerable": true,
+      "section": "Policy 09: Payroll",
+      "expected_span": "The Payroll team archives records using code TX09 for auditing."
+    },
+    {
+      "id": "q044",
+      "query": "Payroll exception manager sign-off reference TX09",
+      "answerable": true,
+      "section": "Policy 09: Payroll",
+      "expected_span": "Any Payroll exception needs manager sign-off and reference TX09."
+    },
+    {
+      "id": "q045",
+      "query": "Payroll escalation path disputes 7 business days",
+      "answerable": true,
+      "section": "Policy 09: Payroll",
+      "expected_span": "The Payroll escalation path resolves disputes in 7 business days."
+    },
+    {
+      "id": "q046",
+      "query": "Travel TX10 approval within 8 days",
+      "answerable": true,
+      "section": "Policy 10: Travel",
+      "expected_span": "The Travel standard requires TX10 approval within 8 days."
+    },
+    {
+      "id": "q047",
+      "query": "Travel submit form TX10 review window closes",
+      "answerable": true,
+      "section": "Policy 10: Travel",
+      "expected_span": "For Travel, customers must submit form TX10 before the review window closes."
+    },
+    {
+      "id": "q048",
+      "query": "Travel archives records code TX10 auditing",
+      "answerable": true,
+      "section": "Policy 10: Travel",
+      "expected_span": "The Travel team archives records using code TX10 for auditing."
+    },
+    {
+      "id": "q049",
+      "query": "Travel exception manager sign-off reference TX10",
+      "answerable": true,
+      "section": "Policy 10: Travel",
+      "expected_span": "Any Travel exception needs manager sign-off and reference TX10."
+    },
+    {
+      "id": "q050",
+      "query": "Travel escalation path disputes 8 business days",
+      "answerable": true,
+      "section": "Policy 10: Travel",
+      "expected_span": "The Travel escalation path resolves disputes in 8 business days."
+    },
+    {
+      "id": "q051",
+      "query": "Warranty TX11 approval within 9 days",
+      "answerable": true,
+      "section": "Policy 11: Warranty",
+      "expected_span": "The Warranty standard requires TX11 approval within 9 days."
+    },
+    {
+      "id": "q052",
+      "query": "Warranty submit form TX11 review window closes",
+      "answerable": true,
+      "section": "Policy 11: Warranty",
+      "expected_span": "For Warranty, customers must submit form TX11 before the review window closes."
+    },
+    {
+      "id": "q053",
+      "query": "Warranty archives records code TX11 auditing",
+      "answerable": true,
+      "section": "Policy 11: Warranty",
+      "expected_span": "The Warranty team archives records using code TX11 for auditing."
+    },
+    {
+      "id": "q054",
+      "query": "Warranty exception manager sign-off reference TX11",
+      "answerable": true,
+      "section": "Policy 11: Warranty",
+      "expected_span": "Any Warranty exception needs manager sign-off and reference TX11."
+    },
+    {
+      "id": "q055",
+      "query": "Warranty escalation path disputes 9 business days",
+      "answerable": true,
+      "section": "Policy 11: Warranty",
+      "expected_span": "The Warranty escalation path resolves disputes in 9 business days."
+    },
+    {
+      "id": "q056",
+      "query": "Support TX12 approval within 10 days",
+      "answerable": true,
+      "section": "Policy 12: Support",
+      "expected_span": "The Support standard requires TX12 approval within 10 days."
+    },
+    {
+      "id": "q057",
+      "query": "Support submit form TX12 review window closes",
+      "answerable": true,
+      "section": "Policy 12: Support",
+      "expected_span": "For Support, customers must submit form TX12 before the review window closes."
+    },
+    {
+      "id": "q058",
+      "query": "Support archives records code TX12 auditing",
+      "answerable": true,
+      "section": "Policy 12: Support",
+      "expected_span": "The Support team archives records using code TX12 for auditing."
+    },
+    {
+      "id": "q059",
+      "query": "Support exception manager sign-off reference TX12",
+      "answerable": true,
+      "section": "Policy 12: Support",
+      "expected_span": "Any Support exception needs manager sign-off and reference TX12."
+    },
+    {
+      "id": "q060",
+      "query": "Support escalation path disputes 10 business days",
+      "answerable": true,
+      "section": "Policy 12: Support",
+      "expected_span": "The Support escalation path resolves disputes in 10 business days."
+    },
+    {
+      "id": "q061",
+      "query": "Provisioning TX13 approval within 11 days",
+      "answerable": true,
+      "section": "Policy 13: Provisioning",
+      "expected_span": "The Provisioning standard requires TX13 approval within 11 days."
+    },
+    {
+      "id": "q062",
+      "query": "Provisioning submit form TX13 review window closes",
+      "answerable": true,
+      "section": "Policy 13: Provisioning",
+      "expected_span": "For Provisioning, customers must submit form TX13 before the review window closes."
+    },
+    {
+      "id": "q063",
+      "query": "Provisioning archives records code TX13 auditing",
+      "answerable": true,
+      "section": "Policy 13: Provisioning",
+      "expected_span": "The Provisioning team archives records using code TX13 for auditing."
+    },
+    {
+      "id": "q064",
+      "query": "Provisioning exception manager sign-off reference TX13",
+      "answerable": true,
+      "section": "Policy 13: Provisioning",
+      "expected_span": "Any Provisioning exception needs manager sign-off and reference TX13."
+    },
+    {
+      "id": "q065",
+      "query": "Provisioning escalation path disputes 11 business days",
+      "answerable": true,
+      "section": "Policy 13: Provisioning",
+      "expected_span": "The Provisioning escalation path resolves disputes in 11 business days."
+    },
+    {
+      "id": "q066",
+      "query": "Monitoring TX14 approval within 5 days",
+      "answerable": true,
+      "section": "Policy 14: Monitoring",
+      "expected_span": "The Monitoring standard requires TX14 approval within 5 days."
+    },
+    {
+      "id": "q067",
+      "query": "Monitoring submit form TX14 review window closes",
+      "answerable": true,
+      "section": "Policy 14: Monitoring",
+      "expected_span": "For Monitoring, customers must submit form TX14 before the review window closes."
+    },
+    {
+      "id": "q068",
+      "query": "Monitoring archives records code TX14 auditing",
+      "answerable": true,
+      "section": "Policy 14: Monitoring",
+      "expected_span": "The Monitoring team archives records using code TX14 for auditing."
+    },
+    {
+      "id": "q069",
+      "query": "Monitoring exception manager sign-off reference TX14",
+      "answerable": true,
+      "section": "Policy 14: Monitoring",
+      "expected_span": "Any Monitoring exception needs manager sign-off and reference TX14."
+    },
+    {
+      "id": "q070",
+      "query": "Monitoring escalation path disputes 5 business days",
+      "answerable": true,
+      "section": "Policy 14: Monitoring",
+      "expected_span": "The Monitoring escalation path resolves disputes in 5 business days."
+    },
+    {
+      "id": "q071",
+      "query": "Incident TX15 approval within 6 days",
+      "answerable": true,
+      "section": "Policy 15: Incident",
+      "expected_span": "The Incident standard requires TX15 approval within 6 days."
+    },
+    {
+      "id": "q072",
+      "query": "Incident submit form TX15 review window closes",
+      "answerable": true,
+      "section": "Policy 15: Incident",
+      "expected_span": "For Incident, customers must submit form TX15 before the review window closes."
+    },
+    {
+      "id": "q073",
+      "query": "Incident archives records code TX15 auditing",
+      "answerable": true,
+      "section": "Policy 15: Incident",
+      "expected_span": "The Incident team archives records using code TX15 for auditing."
+    },
+    {
+      "id": "q074",
+      "query": "Incident exception manager sign-off reference TX15",
+      "answerable": true,
+      "section": "Policy 15: Incident",
+      "expected_span": "Any Incident exception needs manager sign-off and reference TX15."
+    },
+    {
+      "id": "q075",
+      "query": "Incident escalation path disputes 6 business days",
+      "answerable": true,
+      "section": "Policy 15: Incident",
+      "expected_span": "The Incident escalation path resolves disputes in 6 business days."
+    },
+    {
+      "id": "q076",
+      "query": "Vendor TX16 approval within 7 days",
+      "answerable": true,
+      "section": "Policy 16: Vendor",
+      "expected_span": "The Vendor standard requires TX16 approval within 7 days."
+    },
+    {
+      "id": "q077",
+      "query": "Vendor submit form TX16 review window closes",
+      "answerable": true,
+      "section": "Policy 16: Vendor",
+      "expected_span": "For Vendor, customers must submit form TX16 before the review window closes."
+    },
+    {
+      "id": "q078",
+      "query": "Vendor archives records code TX16 auditing",
+      "answerable": true,
+      "section": "Policy 16: Vendor",
+      "expected_span": "The Vendor team archives records using code TX16 for auditing."
+    },
+    {
+      "id": "q079",
+      "query": "Vendor exception manager sign-off reference TX16",
+      "answerable": true,
+      "section": "Policy 16: Vendor",
+      "expected_span": "Any Vendor exception needs manager sign-off and reference TX16."
+    },
+    {
+      "id": "q080",
+      "query": "Vendor escalation path disputes 7 business days",
+      "answerable": true,
+      "section": "Policy 16: Vendor",
+      "expected_span": "The Vendor escalation path resolves disputes in 7 business days."
+    },
+    {
+      "id": "q081",
+      "query": "Licensing TX17 approval within 8 days",
+      "answerable": true,
+      "section": "Policy 17: Licensing",
+      "expected_span": "The Licensing standard requires TX17 approval within 8 days."
+    },
+    {
+      "id": "q082",
+      "query": "Licensing submit form TX17 review window closes",
+      "answerable": true,
+      "section": "Policy 17: Licensing",
+      "expected_span": "For Licensing, customers must submit form TX17 before the review window closes."
+    },
+    {
+      "id": "q083",
+      "query": "Licensing archives records code TX17 auditing",
+      "answerable": true,
+      "section": "Policy 17: Licensing",
+      "expected_span": "The Licensing team archives records using code TX17 for auditing."
+    },
+    {
+      "id": "q084",
+      "query": "Licensing exception manager sign-off reference TX17",
+      "answerable": true,
+      "section": "Policy 17: Licensing",
+      "expected_span": "Any Licensing exception needs manager sign-off and reference TX17."
+    },
+    {
+      "id": "q085",
+      "query": "Licensing escalation path disputes 8 business days",
+      "answerable": true,
+      "section": "Policy 17: Licensing",
+      "expected_span": "The Licensing escalation path resolves disputes in 8 business days."
+    },
+    {
+      "id": "q086",
+      "query": "Training TX18 approval within 9 days",
+      "answerable": true,
+      "section": "Policy 18: Training",
+      "expected_span": "The Training standard requires TX18 approval within 9 days."
+    },
+    {
+      "id": "q087",
+      "query": "Training submit form TX18 review window closes",
+      "answerable": true,
+      "section": "Policy 18: Training",
+      "expected_span": "For Training, customers must submit form TX18 before the review window closes."
+    },
+    {
+      "id": "q088",
+      "query": "Training archives records code TX18 auditing",
+      "answerable": true,
+      "section": "Policy 18: Training",
+      "expected_span": "The Training team archives records using code TX18 for auditing."
+    },
+    {
+      "id": "q089",
+      "query": "Training exception manager sign-off reference TX18",
+      "answerable": true,
+      "section": "Policy 18: Training",
+      "expected_span": "Any Training exception needs manager sign-off and reference TX18."
+    },
+    {
+      "id": "q090",
+      "query": "Training escalation path disputes 9 business days",
+      "answerable": true,
+      "section": "Policy 18: Training",
+      "expected_span": "The Training escalation path resolves disputes in 9 business days."
+    },
+    {
+      "id": "q091",
+      "query": "Billing TX19 approval within 10 days",
+      "answerable": true,
+      "section": "Policy 19: Billing",
+      "expected_span": "The Billing standard requires TX19 approval within 10 days."
+    },
+    {
+      "id": "q092",
+      "query": "Billing submit form TX19 review window closes",
+      "answerable": true,
+      "section": "Policy 19: Billing",
+      "expected_span": "For Billing, customers must submit form TX19 before the review window closes."
+    },
+    {
+      "id": "q093",
+      "query": "Billing archives records code TX19 auditing",
+      "answerable": true,
+      "section": "Policy 19: Billing",
+      "expected_span": "The Billing team archives records using code TX19 for auditing."
+    },
+    {
+      "id": "q094",
+      "query": "Billing exception manager sign-off reference TX19",
+      "answerable": true,
+      "section": "Policy 19: Billing",
+      "expected_span": "Any Billing exception needs manager sign-off and reference TX19."
+    },
+    {
+      "id": "q095",
+      "query": "Billing escalation path disputes 10 business days",
+      "answerable": true,
+      "section": "Policy 19: Billing",
+      "expected_span": "The Billing escalation path resolves disputes in 10 business days."
+    },
+    {
+      "id": "q096",
+      "query": "Compliance TX20 approval within 11 days",
+      "answerable": true,
+      "section": "Policy 20: Compliance",
+      "expected_span": "The Compliance standard requires TX20 approval within 11 days."
+    },
+    {
+      "id": "q097",
+      "query": "Compliance submit form TX20 review window closes",
+      "answerable": true,
+      "section": "Policy 20: Compliance",
+      "expected_span": "For Compliance, customers must submit form TX20 before the review window closes."
+    },
+    {
+      "id": "q098",
+      "query": "Compliance archives records code TX20 auditing",
+      "answerable": true,
+      "section": "Policy 20: Compliance",
+      "expected_span": "The Compliance team archives records using code TX20 for auditing."
+    },
+    {
+      "id": "q099",
+      "query": "Compliance exception manager sign-off reference TX20",
+      "answerable": true,
+      "section": "Policy 20: Compliance",
+      "expected_span": "Any Compliance exception needs manager sign-off and reference TX20."
+    },
+    {
+      "id": "q100",
+      "query": "Compliance escalation path disputes 11 business days",
+      "answerable": true,
+      "section": "Policy 20: Compliance",
+      "expected_span": "The Compliance escalation path resolves disputes in 11 business days."
+    },
+    {
+      "id": "q101",
+      "query": "zebrafish xylophone quokka nimbus variant 0",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q102",
+      "query": "obsidian tangerine velociraptor lattice variant 1",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q103",
+      "query": "cobalt marmalade phosphor zephyr variant 2",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q104",
+      "query": "quasar tapioca monocle fjord variant 3",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q105",
+      "query": "saffron beacon plinth kestrel variant 4",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q106",
+      "query": "umber compass thistle nimbus variant 5",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q107",
+      "query": "vortex caper gantry pelican variant 6",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q108",
+      "query": "wombat cipher saffron quill variant 7",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q109",
+      "query": "yonder marlin basalt quokka variant 8",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q110",
+      "query": "zircon pewter almond nimbus variant 9",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q111",
+      "query": "zebrafish xylophone quokka nimbus variant 10",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q112",
+      "query": "obsidian tangerine velociraptor lattice variant 11",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q113",
+      "query": "cobalt marmalade phosphor zephyr variant 12",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q114",
+      "query": "quasar tapioca monocle fjord variant 13",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q115",
+      "query": "saffron beacon plinth kestrel variant 14",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q116",
+      "query": "umber compass thistle nimbus variant 15",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q117",
+      "query": "vortex caper gantry pelican variant 16",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q118",
+      "query": "wombat cipher saffron quill variant 17",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q119",
+      "query": "yonder marlin basalt quokka variant 18",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    },
+    {
+      "id": "q120",
+      "query": "zircon pewter almond nimbus variant 19",
+      "answerable": false,
+      "section": null,
+      "expected_span": null
+    }
+  ]
+}
