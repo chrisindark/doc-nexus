@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "description": "Canonical registry of documented doc-nexus capabilities and their evidence. Verified by scripts/check_doc_capabilities.py; every documented capability must point to a real test file and real source symbol.",
+  "capabilities": [
+    {
+      "id": "multi-tenancy-isolation",
+      "readmeCapability": "Strict Multi-Tenancy",
+      "doc": "README.md",
+      "claim": "Strict Multi-Tenancy",
+      "source": "app/api/dependencies.py",
+      "export": "get_tenant_id",
+      "test": "tests/test_api_isolation.py",
+      "testNeedle": "test_missing_tenant_header"
+    },
+    {
+      "id": "async-ingestion",
+      "readmeCapability": "Asynchronous Ingestion",
+      "doc": "README.md",
+      "claim": "Asynchronous Ingestion",
+      "source": "app/services/ingest_service.py",
+      "export": "IngestionService",
+      "test": "tests/test_ingest_refactor.py",
+      "testNeedle": "test_service_trigger_background_task"
+    },
+    {
+      "id": "multi-format-parsing",
+      "readmeCapability": "Multi-Format Parsing",
+      "doc": "README.md",
+      "claim": "Multi-Format Parsing",
+      "source": "app/services/parsers/factory.py",
+      "export": "get_parser_for_filename",
+      "test": "tests/test_parsers.py",
+      "testNeedle": "test_parser_factory"
+    },
+    {
+      "id": "recursive-chunking",
+      "readmeCapability": "Recursive Chunker",
+      "doc": "README.md",
+      "claim": "Recursive Chunker",
+      "source": "app/services/chunker.py",
+      "export": "RecursiveCharacterChunker",
+      "test": "tests/test_chunker.py",
+      "testNeedle": "test_chunker_basic"
+    },
+    {
+      "id": "qdrant-vector-store",
+      "readmeCapability": "Vector Database",
+      "doc": "README.md",
+      "claim": "Vector Database",
+      "source": "app/services/qdrant/document_chunks_collection.py",
+      "export": "DocumentChunksCollection",
+      "test": "tests/test_qdrant_store.py",
+      "testNeedle": "test_qdrant_store_tenant_isolation"
+    },
+    {
+      "id": "correlation-id-observability",
+      "readmeCapability": "Observability",
+      "doc": "README.md",
+      "claim": "Observability",
+      "source": "app/core/middleware.py",
+      "export": "CorrelationIdMiddleware",
+      "test": "tests/test_middleware.py",
+      "testNeedle": "test_correlation_id_generated_and_returned"
+    },
+    {
+      "id": "verbatim-claim-extraction",
+      "readmeCapability": "Verbatim Claim Retrieval",
+      "doc": "README.md",
+      "claim": "verbatim claim retrieval",
+      "source": "app/services/verbatim_extractor.py",
+      "export": "VerbatimClaimExtractor",
+      "test": "tests/test_verbatim_markdown.py",
+      "testNeedle": "test_end_to_end_markdown_ingest_and_verbatim_claim_qa"
+    },
+    {
+      "id": "query-service",
+      "readmeCapability": "Query Documents",
+      "doc": "README.md",
+      "claim": "Query Documents",
+      "source": "app/services/query_service.py",
+      "export": "QueryService",
+      "test": "tests/test_api_isolation.py",
+      "testNeedle": "test_end_to_end_ingest_and_multi_tenant_isolation"
+    },
+    {
+      "id": "span-verifiable-claims",
+      "readmeCapability": "Span-Verifiable Verbatim Claims",
+      "doc": "README.md",
+      "claim": "Span-Verifiable Verbatim Claims",
+      "source": "app/api/v1/document_controller.py",
+      "export": "get_document_span",
+      "test": "tests/test_hardening.py",
+      "testNeedle": "test_api_span_verification_and_claim_offsets"
+    },
+    {
+      "id": "path-safe-upload-storage",
+      "readmeCapability": "Path-Safe Upload Storage",
+      "doc": "README.md",
+      "claim": "Path-Safe Upload Storage",
+      "source": "app/core/validation.py",
+      "export": "validate_path_segment",
+      "test": "tests/test_hardening.py",
+      "testNeedle": "test_validation_helpers_reject_path_traversal"
+    }
+  ]
+}

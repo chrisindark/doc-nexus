@@ -1,0 +1,69 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: doc-nexus-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-postgres}
+      - POSTGRES_DB=doc_nexus
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d doc_nexus"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: doc-nexus-qdrant
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    restart: unless-stopped
+
+  migrate:
+    build: .
+    container_name: doc-nexus-migrate
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      - PYTHON_ENV=production
+      - DATABASE_URL=postgresql+psycopg2://postgres:${POSTGRES_PASSWORD:-postgres}@postgres:5432/doc_nexus
+      - DB_APP_ROLE=${DB_APP_ROLE:-doc_nexus_app}
+      - DB_APP_PASSWORD=${DB_APP_PASSWORD:?DB_APP_PASSWORD must be set}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  api:
+    build: .
+    container_name: doc-nexus-api
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHON_ENV=production
+      - QDRANT_URL=http://qdrant:6333
+      - DATABASE_URL=postgresql+asyncpg://${DB_APP_ROLE:-doc_nexus_app}:${DB_APP_PASSWORD:?DB_APP_PASSWORD must be set}@postgres:5432/doc_nexus
+      - INFERENCE_BASE_URL=${INFERENCE_BASE_URL:-http://host.docker.internal:7997}
+      - EMBEDDING_MODEL_NAME=all-MiniLM-L6-v2
+      - CORS_ORIGINS=${CORS_ORIGINS:-}
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+      migrate:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+volumes:
+  qdrant_data:
+  postgres_data:
